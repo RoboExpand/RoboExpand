@@ -68,7 +68,7 @@ The gallery includes rigid bowls and fruit, articulated objects such as the draw
 </td>
 <td width="45%" valign="top">
 
-https://github.com/user-attachments/assets/98dfab4b-6926-48c8-82e0-df5f005e1984
+<img src="assets/asset-scene.webp" alt="Automatically looping view of reconstructed simulation assets" width="100%">
 
 <strong>Assets in simulation</strong>
 
