@@ -109,8 +109,6 @@ The largest difference appeared when other fruit surrounded the lemon. The real-
 
 The RoboExpand code is licensed under the [Apache License 2.0](LICENSE). Third-party components are subject to their respective licenses.
 
-The RoboExpand paper is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-
 ## Citation
 
 If you use RoboExpand in your research, please cite:
