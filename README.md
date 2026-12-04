@@ -67,8 +67,11 @@ The gallery includes rigid bowls and fruit, articulated objects such as the draw
 <br><strong>Reconstructed objects</strong> · Select the figure to enlarge it.
 </td>
 <td width="45%" valign="top">
-<img src="https://github.com/user-attachments/assets/2b92aa4b-2d49-4a76-b926-b514fd0c483a" alt="Reconstructed objects arranged around a simulated humanoid at a table" width="100%">
-<br><strong>Assets in simulation</strong> · <a href="https://roboexpand.github.io/assets/web/asset-scene.mp4">Scene video</a>
+
+https://github.com/user-attachments/assets/98dfab4b-6926-48c8-82e0-df5f005e1984
+
+<strong>Assets in simulation</strong>
+
 </td>
 </tr>
 </table>
